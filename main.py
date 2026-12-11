@@ -12,4 +12,4 @@ elif operacja == "/":
 	if b == 0:
 		print("Dzielenie niemożliwe")
 		exit()
-        print(f"{a} / {b} = {a/b}")
+    print(f"{a} / {b} = {a/b}")
