@@ -9,4 +9,6 @@ elif operacja == "-":
 elif operacja == "*":
 	print(f"{a} * {b} = {a*b}")
 elif operacja == "/":
+		if b == 0:
+			print("Operajca niemozliwa")
         print(f"{a} / {b} = {a/b}")
